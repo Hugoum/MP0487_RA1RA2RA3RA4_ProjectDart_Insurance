@@ -1,3 +1,4 @@
+//Simulacro Insurance Management System
 import 'dart:io'; // Required to capture user keyboard input via stdin
 import 'package:insurance/src/internal.dart';
 import 'package:insurance/src/constants.dart';
